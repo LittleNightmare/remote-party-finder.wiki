@@ -56,7 +56,6 @@ http://<my-server>/api
 
 ### 2. Get Listing Details
 
-可能有问题，我一直失败
 - **Endpoint:** `/listing/{id}`
 - **Method:** `GET`
 - **Path Parameters:**
