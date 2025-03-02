@@ -64,41 +64,71 @@ http://<my-server>/api
 - **Response:**
   - **Status Code:** `200 OK`
   - **Content:**
-    ```json
+```json
+{
+  "id": 123456890,
+  "name": "玩家名字",
+  "description": "",
+  "created_world": "红茶川",
+  "home_world": "红茶川",
+  "category": "None",
+  "duty": "无",
+  "min_item_level": 0,
+  "slots_filled": 1,
+  "slots_available": 8,
+  "time_left": 8.55,
+  "updated_at": "2025-03-02T16:59:15.667+00:00",
+  "is_cross_world": true,
+  "beginners_welcome": false,
+  "duty_type": "Other",
+  "objective": "NONE",
+  "conditions": "NONE",
+  "loot_rules": "NONE",
+  "slots": [
     {
-      "id": 1,
-      "name": "Example Listing",
-      "description": "This is an example listing.",
-      "created_world": "World A",
-      "home_world": "World B",
-      "category": "Category 1",
-      "duty": "Duty Example",
-      "min_item_level": 10,
-      "slots_filled": 2,
-      "slots_available": 3,
-      "time_left": 120.0,
-      "updated_at": "2023-10-01T12:00:00Z",
-      "is_cross_world": false,
-      "beginners_welcome": true,
-      "duty_type": "Raid",
-      "objective": "Complete the dungeon",
-      "conditions": "Level 10+",
-      "loot_rules": "Need before greed",
-      "slots": [
-        {
-          "filled": true,
-          "role": "Tank",
-          "job": "Paladin"
-        },
-        {
-          "filled": false,
-          "role": "DPS",
-          "job": "Warrior"
-        }
-      ],
-      "datacenter": "DataCenter 1"
+      "filled": true,
+      "role": "DPS",
+      "job": "BLM"
+    },
+    {
+      "filled": false,
+      "role": null,
+      "job": "GLA PGL MRD LNC ARC CNJ THM PLD MNK WAR DRG BRD WHM BLM ACN SMN SCH ROG NIN MCH DRK AST SAM RDM BLU GNB DNC RPR SGE VPR PCT"
+    },
+    {
+      "filled": false,
+      "role": null,
+      "job": "GLA PGL MRD LNC ARC CNJ THM PLD MNK WAR DRG BRD WHM BLM ACN SMN SCH ROG NIN MCH DRK AST SAM RDM BLU GNB DNC RPR SGE VPR PCT"
+    },
+    {
+      "filled": false,
+      "role": null,
+      "job": "GLA PGL MRD LNC ARC CNJ THM PLD MNK WAR DRG BRD WHM BLM ACN SMN SCH ROG NIN MCH DRK AST SAM RDM BLU GNB DNC RPR SGE VPR PCT"
+    },
+    {
+      "filled": false,
+      "role": null,
+      "job": "GLA PGL MRD LNC ARC CNJ THM PLD MNK WAR DRG BRD WHM BLM ACN SMN SCH ROG NIN MCH DRK AST SAM RDM BLU GNB DNC RPR SGE VPR PCT"
+    },
+    {
+      "filled": false,
+      "role": null,
+      "job": "GLA PGL MRD LNC ARC CNJ THM PLD MNK WAR DRG BRD WHM BLM ACN SMN SCH ROG NIN MCH DRK AST SAM RDM BLU GNB DNC RPR SGE VPR PCT"
+    },
+    {
+      "filled": false,
+      "role": null,
+      "job": "GLA PGL MRD LNC ARC CNJ THM PLD MNK WAR DRG BRD WHM BLM ACN SMN SCH ROG NIN MCH DRK AST SAM RDM BLU GNB DNC RPR SGE VPR PCT"
+    },
+    {
+      "filled": false,
+      "role": null,
+      "job": "GLA PGL MRD LNC ARC CNJ THM PLD MNK WAR DRG BRD WHM BLM ACN SMN SCH ROG NIN MCH DRK AST SAM RDM BLU GNB DNC RPR SGE VPR PCT"
     }
-    ```
+  ],
+  "datacenter": "豆豆柴"
+}
+```
 
 - **Error Responses:**
   - **Status Code:** `404 Not Found`
