@@ -1,5 +1,3 @@
-# API Documentation
-
 ## Overview
 
 This API provides endpoints to interact with listings in a gaming context, allowing users to retrieve a list of available listings and details about specific listings. The API is built using Rust and utilizes the Warp framework for handling HTTP requests.
