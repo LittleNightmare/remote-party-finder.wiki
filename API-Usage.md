@@ -21,6 +21,8 @@ http://<my-server>/api
   - `world` (optional): Filter listings by world. e.g `水晶塔`, `紫水栈桥`, `潮风亭`, `拉诺西亚`...
   - `search` (optional): Search for listings by name or description.
   - `datacenter` (optional): Filter listings by datacenter. e.g. `豆豆柴`, `猫小胖`, `莫古力`, `陆行鸟`
+  - `jobs` (optional): Filter listings by job IDs, supports multiple IDs separated by commas (e.g., "1,2,8").
+  - `jobs[]` (optional): Filter listings by job IDs in array format (e.g., jobs[]=8&jobs[]=10).
 
 - **Response:**
   - **Status Code:** `200 OK`
