@@ -23,6 +23,8 @@ http://<my-server>/api
   - `datacenter` (optional): Filter listings by datacenter. e.g. `豆豆柴`, `猫小胖`, `莫古力`, `陆行鸟`
   - `jobs` (optional): Filter listings by job IDs, supports multiple IDs separated by commas (e.g., "1,2,8").
   - `jobs[]` (optional): Filter listings by job IDs in array format (e.g., jobs[]=8&jobs[]=10).
+  - `duty` (optional): Filter listings by duty IDs, supports multiple IDs separated by commas (e.g., "1,2,8").
+  - `duty[]` (optional): Filter listings by duty IDs in array format (e.g., duty[]=8&duty[]=10).
 
 - **Response:**
   - **Status Code:** `200 OK`
@@ -148,10 +150,30 @@ http://<my-server>/api
       }
       ```
 
+## Examples
+
+### Filter by duty and jobs
+```
+/api/listings?duty=1006,1007,1017&jobs=8,10
+```
+
+### Filter by duty with array format
+```
+/api/listings?duty[]=1006&duty[]=1007
+```
+
+### Filter by datacenter, category and jobs
+```
+/api/listings?datacenter=猫小胖&category=HighEndDuty&jobs[]=10&jobs[]=21
+```
+
 ## Notes
 
 - The API uses MongoDB for data storage and retrieval.
 - The `time_left` field represents the remaining time for the listing in seconds.
 - The `pagination` object provides information about the total number of listings, the current page, the number of listings per page, and the total number of pages available.
+- Duty IDs refer to specific dungeons, trials, raids, etc. in the game. They can be found in the duties.rs file.
+- Job IDs can be found in the jobs.rs file.
+- For better cache performance, parameter order doesn't matter (e.g., `jobs=1,2,3` and `jobs=3,2,1` will yield the same results).
 
-This documentation provides a comprehensive overview of the API's functionality, allowing developers to integrate and utilize the endpoints effectively.
+This documentation provides a comprehensive overview of the API's functionality, allowing developers to integrate and utilize the endpoints effectively. 
