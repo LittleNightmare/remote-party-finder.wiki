@@ -20,11 +20,9 @@ http://<my-server>/api
   - `category` (optional): Filter listings by [category](https://github.com/LittleNightmare/remote-party-finder/blob/main/server/src/ffxiv/duties.rs#L14). 
   - `world` (optional): Filter listings by world. e.g `水晶塔`, `紫水栈桥`, `潮风亭`, `拉诺西亚`...
   - `search` (optional): Search for listings by name or description.
-  - `datacenter` (optional): Filter listings by datacenter. e.g. `豆豆柴`, `猫小胖`, `莫古力`, `陆行鸟`
+  - `datacenter` (optional): Filter listings by datacenter. Supports multiple values separated by commas. e.g. `豆豆柴,猫小胖`
   - `jobs` (optional): Filter listings by job IDs, supports multiple IDs separated by commas (e.g., "1,2,8").
-  - `jobs[]` (optional): Filter listings by job IDs in array format (e.g., jobs[]=8&jobs[]=10).
   - `duty` (optional): Filter listings by duty IDs, supports multiple IDs separated by commas (e.g., "1,2,8").
-  - `duty[]` (optional): Filter listings by duty IDs in array format (e.g., duty[]=8&duty[]=10).
 
 - **Response:**
   - **Status Code:** `200 OK`
@@ -152,19 +150,19 @@ http://<my-server>/api
 
 ## Examples
 
+### Filter by multiple datacenters
+```
+/api/listings?datacenter=猫小胖,豆豆柴
+```
+
 ### Filter by duty and jobs
 ```
 /api/listings?duty=1006,1007,1017&jobs=8,10
 ```
 
-### Filter by duty with array format
-```
-/api/listings?duty[]=1006&duty[]=1007
-```
-
 ### Filter by datacenter, category and jobs
 ```
-/api/listings?datacenter=猫小胖&category=HighEndDuty&jobs[]=10&jobs[]=21
+/api/listings?datacenter=猫小胖&category=HighEndDuty&jobs=10,21
 ```
 
 ## Notes
